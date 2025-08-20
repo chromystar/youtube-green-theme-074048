@@ -1,0 +1,246 @@
+/* YouTube Green Theme Extension - CSS Overrides */
+/* Applies green color scheme when .youtube-green-theme class is present */
+
+/* Define green color variables */
+.youtube-green-theme {
+  --green-primary: #4CAF50;
+  --green-primary-dark: #388E3C;
+  --green-primary-light: #66BB6A;
+  --green-secondary: #81C784;
+  --green-accent: #2E7D32;
+  --green-hover: rgba(76, 175, 80, 0.1);
+  --green-pressed: rgba(76, 175, 80, 0.2);
+}
+
+/* YouTube Logo and Branding */
+.youtube-green-theme #logo-icon svg,
+.youtube-green-theme ytd-logo svg,
+.youtube-green-theme #logo svg {
+  fill: var(--green-primary) !important;
+}
+
+/* Primary Buttons */
+.youtube-green-theme ytd-subscribe-button-renderer .style-scope.ytd-subscribe-button-renderer,
+.youtube-green-theme #subscribe-button button,
+.youtube-green-theme ytd-button-renderer[is-paper-button][button-renderer] button {
+  background-color: var(--green-primary) !important;
+  border-color: var(--green-primary) !important;
+}
+
+.youtube-green-theme ytd-subscribe-button-renderer .style-scope.ytd-subscribe-button-renderer:hover,
+.youtube-green-theme #subscribe-button button:hover {
+  background-color: var(--green-primary-dark) !important;
+}
+
+/* Like/Dislike Buttons */
+.youtube-green-theme ytd-toggle-button-renderer button[aria-pressed="true"],
+.youtube-green-theme #top-level-buttons ytd-toggle-button-renderer button[aria-pressed="true"] {
+  color: var(--green-primary) !important;
+}
+
+.youtube-green-theme ytd-toggle-button-renderer button[aria-pressed="true"] yt-icon {
+  color: var(--green-primary) !important;
+}
+
+/* Progress Bar */
+.youtube-green-theme .ytp-progress-bar,
+.youtube-green-theme .ytp-play-progress {
+  background-color: var(--green-primary) !important;
+}
+
+.youtube-green-theme .ytp-scrubber-button {
+  background-color: var(--green-primary) !important;
+}
+
+.youtube-green-theme .ytp-load-progress {
+  background-color: var(--green-secondary) !important;
+}
+
+/* Volume Bar */
+.youtube-green-theme .ytp-volume-slider-handle {
+  background-color: var(--green-primary) !important;
+}
+
+.youtube-green-theme .ytp-volume-slider-track {
+  background-color: var(--green-primary) !important;
+}
+
+/* Notification Bell */
+.youtube-green-theme ytd-notification-topbar-button-renderer button[aria-label*="notification"] yt-icon,
+.youtube-green-theme #notification-button yt-icon {
+  color: var(--green-primary) !important;
+}
+
+/* Links and Text Highlights */
+.youtube-green-theme a,
+.youtube-green-theme yt-formatted-string a {
+  color: var(--green-primary) !important;
+}
+
+.youtube-green-theme #video-title,
+.youtube-green-theme #video-title-link,
+.youtube-green-theme h3.ytd-video-renderer a {
+  color: var(--green-primary) !important;
+}
+
+/* Channel Subscribe Buttons */
+.youtube-green-theme ytd-subscribe-button-renderer[subscribed] button {
+  background-color: var(--green-secondary) !important;
+  color: var(--green-accent) !important;
+}
+
+/* Search Suggestions */
+.youtube-green-theme .sbsb_c {
+  background-color: var(--green-hover) !important;
+}
+
+/* Sidebar Navigation */
+.youtube-green-theme ytd-guide-entry-renderer[active] .guide-icon,
+.youtube-green-theme ytd-guide-entry-renderer[active] yt-icon {
+  color: var(--green-primary) !important;
+}
+
+.youtube-green-theme ytd-guide-entry-renderer[active] {
+  background-color: var(--green-hover) !important;
+}
+
+/* Tabs */
+.youtube-green-theme paper-tab[aria-selected="true"],
+.youtube-green-theme ytd-c4-tabbed-header-renderer paper-tab[aria-selected="true"] {
+  color: var(--green-primary) !important;
+  border-bottom-color: var(--green-primary) !important;
+}
+
+/* Comments */
+.youtube-green-theme #like-button.ytd-comment-action-buttons-renderer button,
+.youtube-green-theme #dislike-button.ytd-comment-action-buttons-renderer button {
+  color: var(--green-primary) !important;
+}
+
+/* Playlist Controls */
+.youtube-green-theme .ytd-playlist-sidebar-renderer .index-message {
+  color: var(--green-primary) !important;
+}
+
+/* Chips/Tags */
+.youtube-green-theme yt-chip-cloud-chip-renderer[chip-style="STYLE_DEFAULT"][selected] {
+  background-color: var(--green-primary) !important;
+  color: white !important;
+}
+
+/* Upload Button */
+.youtube-green-theme ytd-topbar-menu-button-renderer[button-renderer] button {
+  background-color: var(--green-primary) !important;
+}
+
+/* Premium/Membership Indicators */
+.youtube-green-theme ytd-channel-name .badge-style-type-membership,
+.youtube-green-theme .badge-style-type-membership {
+  background-color: var(--green-primary) !important;
+}
+
+/* Livestream Indicators */
+.youtube-green-theme .badge-style-type-live-now {
+  background-color: var(--green-primary) !important;
+}
+
+/* Menu Items Hover */
+.youtube-green-theme ytd-menu-service-item-renderer:hover,
+.youtube-green-theme ytd-compact-link-renderer:hover {
+  background-color: var(--green-hover) !important;
+}
+
+/* Toggle Buttons */
+.youtube-green-theme tp-yt-paper-toggle-button[checked] .toggle-bar {
+  background-color: var(--green-secondary) !important;
+}
+
+.youtube-green-theme tp-yt-paper-toggle-button[checked] .toggle-button {
+  background-color: var(--green-primary) !important;
+}
+
+/* Action Buttons */
+.youtube-green-theme ytd-button-renderer[is-icon-button][style-target="button-shape"] button:hover,
+.youtube-green-theme ytd-toggle-button-renderer button:hover {
+  background-color: var(--green-hover) !important;
+}
+
+/* Timestamps */
+.youtube-green-theme .ytp-time-current,
+.youtube-green-theme .ytp-time-duration,
+.youtube-green-theme .ytp-time-separator {
+  color: var(--green-primary) !important;
+}
+
+/* Playlist Current Item */
+.youtube-green-theme ytd-playlist-panel-video-renderer[selected] {
+  background-color: var(--green-hover) !important;
+}
+
+.youtube-green-theme ytd-playlist-panel-video-renderer[selected] #index {
+  color: var(--green-primary) !important;
+}
+
+/* Theater Mode and Fullscreen Controls */
+.youtube-green-theme .ytp-fullscreen-button,
+.youtube-green-theme .ytp-size-button {
+  color: var(--green-primary) !important;
+}
+
+/* Search Bar Focus */
+.youtube-green-theme #search:focus-within #search-form {
+  border-color: var(--green-primary) !important;
+}
+
+/* Notification Dots */
+.youtube-green-theme .notification-dot,
+.youtube-green-theme .yt-spec-avatar-shape__badge {
+  background-color: var(--green-primary) !important;
+}
+
+/* Dark Mode Compatibility */
+.youtube-green-theme[dark] a,
+.youtube-green-theme[dark] yt-formatted-string a {
+  color: var(--green-secondary) !important;
+}
+
+.youtube-green-theme[dark] #video-title,
+.youtube-green-theme[dark] #video-title-link {
+  color: var(--green-secondary) !important;
+}
+
+/* Accessibility - Focus Indicators */
+.youtube-green-theme button:focus-visible,
+.youtube-green-theme a:focus-visible {
+  outline-color: var(--green-primary) !important;
+}
+
+/* Special Cases for Different YouTube Layouts */
+
+/* Shorts */
+.youtube-green-theme ytd-reel-video-renderer .like-button-renderer button[aria-pressed="true"] yt-icon,
+.youtube-green-theme ytd-reel-video-renderer .dislike-button-renderer button[aria-pressed="true"] yt-icon {
+  color: var(--green-primary) !important;
+}
+
+/* Music */
+.youtube-green-theme ytmusic-player-bar .progress-bar .slider-knob,
+.youtube-green-theme ytmusic-player-bar .progress-bar .slider-track-container .slider-track {
+  background-color: var(--green-primary) !important;
+}
+
+/* Gaming */
+.youtube-green-theme ytd-gaming-home-header-renderer .gaming-header-button {
+  background-color: var(--green-primary) !important;
+}
+
+/* Creator Studio Elements */
+.youtube-green-theme .creator-editor-progress-bar,
+.youtube-green-theme .creator-progress-bar {
+  background-color: var(--green-primary) !important;
+}
+
+/* Smooth Transitions */
+.youtube-green-theme * {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease !important;
+}
